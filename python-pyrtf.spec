@@ -3,7 +3,7 @@
 Name: 	 	python2-pyrtf
 Summary: 	Python module to generate RTF documents
 Version: 	0.45
-Release: 	8
+Release: 	9
 Source0:	http://downloads.sourceforge.net/pyrtf/%{oname}-%{version}.tar.bz2
 URL:		https://pyrtf.sourceforge.net/
 License:	GPL+
